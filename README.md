@@ -1,30 +1,86 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00FF41&height=200&section=header&text=Ammar%20%22F1Z1L4L%22%20Karabulut&fontSize=40&fontColor=00FF41&animation=fadeIn&fontAlignY=38&desc=Penetration%20Tester%20%7C%20Security%20Researcher%20%7C%20CVE%20Hunter&descAlignY=55&descColor=ffffff" />
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Penetration+Tester+%26+Security+Researcher;Web+App+%7C+Network+%7C+Red+Team;CEH+%7C+eCPPT+%7C+OSCP+Candidate;Read+the+source.+Break+the+assumptions." alt="Typing SVG" />
+</p>
+
 ---
-<h1 align="center">Hi , I'm Ammar "F1Z1L4L" KARABULUT</h1>
 
-<div align="center">
-    <p align="center">
-        <img style="margin-top:7px;" src="https://i.pinimg.com/originals/6f/e6/29/6fe62928471ace68987a69c3d6778e51.gif" />
-    </p>
-    <br />
-</div>
+## 🧑‍💻 About Me
 
+```python
+class F1Z1L4L:
+    name   = "Ammar Karabulut"
+    alias  = "F1Z1L4L"
+    role   = "Penetration Tester & Security Researcher"
+    certs  = ["CEH", "eCPPT", "OSCP (in progress)"]
+    focus  = ["CVE Research", "Web App Pentesting", "Red Team Ops"]
+    tools  = ["Burp Suite", "Metasploit", "Kali Linux", "Python"]
+    motto  = "Read the source. Break the assumptions."
+```
 
-<h1 align="center" >Social Media</h1>
-<p align="center" >
-  <a href="https://twitter.com/fizil4l_root" target="blank"><img style="margin-top:7px;" align="center"
-              src="https://cliply.co/wp-content/uploads/2021/09/CLIPLY_372109260_TWITTER_LOGO_400.gif"
-              alt="ammarkrblt" height="40" width="40" /></a>
-  <a href="https://www.instagram.com/ammarkrblt/" target="blank"><img style="margin-top:7px;" align="center"
-              src="https://1.bp.blogspot.com/-NlNfv0ficzc/X8Uzi_fDxeI/AAAAAAAAQnI/Uw6c0qh5b2YCRR0uYlp8mRmNE1ZPTUoRgCLcBGAsYHQ/s400/371907300_INSTAGRAM_ICON_TRANSPARENT_400.giff"
-              alt="ammarkrblt" height="40" width="40" /></a>
-  <a href="https://www.linkedin.com/in/ammar-karabulut-a8261a1ab/" target="blank"><img style="margin-top:7px;" align="center"
-              src="https://cliply.co/wp-content/uploads/2021/02/372102050_LINKEDIN_ICON_TRANSPARENT_1080.gif"
-              alt="ammarkrblt" height="40" width="40" /></a>
-  <a href="https://www.youtube.com/channel/UC-sMWJ4D6KxIkkK5IPaAiCw" target="blank"><img style="margin-top:7px;" align="center"
-              src="https://cliply.co/wp-content/uploads/2019/07/371907120_YOUTUBE_ICON_TRANSPARENT_400.gif"
-              alt="ammarkrblt" height="40" width="40" /></a>
-  <a href="https://tryhackme.com/p/F1Z1L4L" target="blank"><img style="margin-top:7px;" align="center"
-              src="https://tryhackme.com/img/favicon.png"
-              alt="ammarkrblt" height="40" width="40" /></a>
-  </p>
-  
+---
+
+## 🏅 Certifications
+
+<p align="center">
+  <img src="https://img.shields.io/badge/CEH-Certified%20Ethical%20Hacker-FF0000?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/eCPPT-Professional%20Pentester-0057B8?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/OSCP-In%20Progress...-FF6600?style=for-the-badge&logoColor=white" />
+</p>
+
+---
+
+## ⚔️ Skills & Tools
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Kali_Linux-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ammarkrblt&show_icons=true&theme=matrix&hide_border=true&count_private=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=ffffff" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ammarkrblt&layout=compact&theme=matrix&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=ffffff" height="170"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ammarkrblt&theme=matrix&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41" />
+</p>
+
+---
+
+## 🌐 Connect
+
+<p align="center">
+  <a href="https://twitter.com/fizil4l_root">
+    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/>
+  </a>
+  <a href="https://www.instagram.com/ammarkrblt/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/ammar-karabulut-a8261a1ab/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://www.youtube.com/channel/UC-sMWJ4D6KxIkkK5IPaAiCw">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+  </a>
+  <a href="https://tryhackme.com/p/F1Z1L4L">
+    <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ammarkrblt&color=00ff41&style=flat-square&label=Profile+Views" />
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,100:000000&height=120&section=footer" />

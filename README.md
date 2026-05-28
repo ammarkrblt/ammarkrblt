@@ -49,12 +49,15 @@ class F1Z1L4L:
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ammarkrblt&show_icons=true&theme=matrix&hide_border=true&count_private=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=ffffff" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ammarkrblt&layout=compact&theme=matrix&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=ffffff" height="170"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=ammarkrblt&theme=matrix&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ammarkrblt&theme=matrix&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41" />
+  <img src="https://streak-stats.demolab.com?user=ammarkrblt&theme=dark&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=ffffff&dates=aaaaaa&sideNums=ffffff&currStreakNum=00FF41" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ammarkrblt&bg_color=0D1117&color=00FF41&line=00FF41&point=ffffff&area=true&hide_border=true" />
 </p>
 
 ---

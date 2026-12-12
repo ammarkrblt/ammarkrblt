@@ -1,7 +1,7 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00FF41&height=200&section=header&text=Ammar%20%22F1Z1L4L%22%20Karabulut&fontSize=40&fontColor=00FF41&animation=fadeIn&fontAlignY=38&desc=Penetration%20Tester%20%7C%20Security%20Researcher%20%7C%20CVE%20Hunter&descAlignY=55&descColor=ffffff" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00FF41&height=200&section=header&text=Ammar%20%22F1Z1L4L%22%20Karabulut&fontSize=40&fontColor=00FF41&animation=fadeIn&fontAlignY=38&desc=Penetration%20Tester%20%7C%20Red%20Teamer%20%7C%20OSCP%2B&descAlignY=55&descColor=ffffff" />
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Penetration+Tester+%26+Security+Researcher;Web+App+%7C+Network+%7C+Red+Team;CEH+%7C+eCPPT+%7C+OSCP+Candidate;Read+the+source.+Break+the+assumptions." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Penetration+Tester+%26+Red+Teamer;Active+Directory+%7C+Web%2FAPI+%7C+Red+Team;OSCP%2B+%7C+eCPPTv2+%7C+CEH+%7C+CAP;Read+the+source.+Break+the+assumptions." alt="Typing SVG" />
 </p>
 
 ---
@@ -12,9 +12,9 @@
 class F1Z1L4L:
     name  = "Ammar Karabulut"
     alias = "F1Z1L4L"
-    role  = "Penetration Tester & Security Researcher"
-    certs = ["CEH", "eCPPT", "OSCP (in progress)"]
-    focus = ["CVE Research", "Web App Pentesting", "Red Team Ops"]
+    role  = "Penetration Tester & Red Teamer"
+    certs = ["OSCP+", "eCPPTv2", "CEH", "CAP"]
+    focus = ["Active Directory", "Web/API Security", "Red Team Ops", "Threat Intel"]
     tools = ["Burp Suite", "Metasploit", "Kali Linux", "Python"]
     motto = "Read the source. Break the assumptions."
 ```
@@ -24,9 +24,10 @@ class F1Z1L4L:
 ## 🏅 Certifications
 
 <p align="center">
+<img src="https://img.shields.io/badge/OSCP%2B-Offensive%20Security%20Certified-990000?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/eCPPTv2-Professional%20Pentester-0057B8?style=for-the-badge&logoColor=white" />
 <img src="https://img.shields.io/badge/CEH-Certified%20Ethical%20Hacker-FF0000?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/eCPPT-Professional%20Pentester-0057B8?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/OSCP-In%20Progress...-FF6600?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/CAP-Certified%20AppSec%20Practitioner-6A1B9A?style=for-the-badge&logoColor=white" />
 </p>
 
 ---
@@ -76,7 +77,7 @@ class F1Z1L4L:
 <a href="https://www.instagram.com/ammarkrblt/">
 <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
-<a href="https://www.linkedin.com/in/ammar-karabulut-a8261a1ab/">
+<a href="https://www.linkedin.com/in/f1z1l4l/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://www.youtube.com/channel/UC-sMWJ4D6KxIkkK5IPaAiCw">
